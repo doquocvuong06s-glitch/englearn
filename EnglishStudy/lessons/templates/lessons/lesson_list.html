@@ -1,0 +1,11 @@
+<h1>Danh sách Bài học Tiếng Anh</h1>
+<ul>
+    {% for lesson in lessons %}
+        <li>
+            <a href="{% url 'lesson_detail' lesson.id %}">
+                {{ lesson.title }}
+            </a>
+            <p>{{ lesson.description|truncatechars:100 }}</p>
+        </li>
+    {% endfor %}
+</ul>
